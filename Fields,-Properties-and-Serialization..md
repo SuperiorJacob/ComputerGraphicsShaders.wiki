@@ -47,7 +47,11 @@ Remember you can also use the ``[Space()]`` attribute to seperate variable types
 
 You can also use the ``[Header(string)]`` attribute to declare a header for more readability in the editor.
 
-Now, lets say you have several game objects needed, then make a list or array instead of making a bunch of things. Or if you have a bunch of data like information for movement or information for many things that are in the generalized category of something like Movement, Shooting, Rigging etc, you can make a public struct in your class, ``[System.Serialize]`` it, and this allows you to have a category in the editor and have all your data nicely stored in one block instead of many! 
+Now, lets say you have several game objects needed, then make a list or array instead of making a bunch of variables. Or if you have a bunch of data like information for movement or information for many things that are in the generalized category of something like Movement, Shooting, Rigging etc, you can make a public struct in your class, ``[System.Serialize]`` it, and this allows you to have a category in the editor and have all your data nicely stored in one block instead of many! 
+
+Also structs are useful if you want a bunch of objects with different names but also dont want to clog your code.
+
+But don't forget, if your going to have a heap of data, and multiple objects who also use said data or have their own, look into ScriptableObjects instead of clumping all of your memory onto this component (Remember, ScriptableObjects should also follow the same coding convention).
 
 #### Layout Code Example
 ``csharp``
