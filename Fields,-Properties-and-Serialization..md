@@ -1,11 +1,12 @@
 This wiki page contains information on how to properly layout fields, properties, serialization and some useful tips of usage.
 
 ## Table of Contents
+1. [Naming Conventions](#naming-conventions)
+2. [Fields](#fields)
+   1. [Private vs Public](#private-vs-public)
+3. [Properties](#properties)
 
-## Fields
-The field, a pesky variable that without being done properly can lead to some very annoying circumstances later on.
-
-### Naming Conventions
+## Naming Conventions
 Heres the basics to always remember:
 * Always use camelCase for fields.
 * Always use PascalCase for properties.
@@ -16,6 +17,9 @@ get => return _expensiveCalculation; set => _expensiveCalculation = value; };
 ``
 * Your variable names must have two words atleast, example instead of *speed*, in which is a float thats used to manipulate movement, you'd therefore make it *movementSpeed*, this also allows the reader to understand what the variable does aswell as find it much easier.
 * Booleans are usually is doing or is not doing, so an example is: isJumping  isRunning, isShoooting etc.
+
+## Fields
+The field, a pesky variable that without being done properly can lead to some very annoying circumstances later on.
 
 ### Private vs Public
 Now, obviously you know the answer, if you want a variable to be accessed by another class you just make it private and make a get setter for it, but heres the problem, when are you meant to make it public, serialized, or use a get setter? Well in unity this is a very big question that doesnt exactly get explained thoroughly.
