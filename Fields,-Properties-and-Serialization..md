@@ -76,3 +76,8 @@ But don't forget, if your going to have a heap of data, and multiple objects who
 ## Serialization
 
 ## How to change variable names without losing the current editor customized version?
+Before changing the variable names, add a ``using UnityEngine.Serialization;`` to the top of the file. Dont worry, well delete this shortly.
+
+Now behind every value your about to ``[FormerlySerializedAs("currentvaluename")]`` and do not save until you have written the value name. Then right click the value and click rename, now rename that value and it should update! Do not use replace all otherwise youll lose your stuff you must individual rename or use visual studios nifty rename tool. Now save the file and watch the new variable not delete its previous value. Useful for data in anything.
+
+Now that you did all that, you can delete the using UnityEngine.Serialization and every FormerlySerializedAs and boom your all done your values have a new name and kept the old values!
