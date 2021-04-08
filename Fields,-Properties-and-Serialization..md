@@ -14,7 +14,7 @@ Heres the basics to always remember:
 public ExpensiveCalcuation { 
 get => return _expensiveCalculation; set => _expensiveCalculation = value; };
 ``
-* Your variable names must have two words atleast, instead of *speed* in which is a float which is used to manipulate movement, you'd therefore make it *movementSpeed*, this also allows the reader to understand what the variable does aswell as find it much easier.
+* Your variable names must have two words atleast, example instead of *speed*, in which is a float thats used to manipulate movement, you'd therefore make it *movementSpeed*, this also allows the reader to understand what the variable does aswell as find it much easier.
 * Booleans are usually is doing or is not doing, so an example is: isJumping  isRunning, isShoooting etc.
 
 ### Private vs Public
