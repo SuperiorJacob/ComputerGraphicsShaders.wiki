@@ -3,6 +3,7 @@ This wiki page contains information on how to properly layout fields, properties
 ## Table of Contents
 1. [Naming Conventions](#naming-conventions)
 2. [Fields](#fields)
+   
    i. [Private vs Public](#private-vs-public)
    ii. [Public/Editor](#public-editor)
    iii. [Layout Code Example](#layout-code-example)
