@@ -14,7 +14,8 @@ Heres the basics to always remember:
 public ExpensiveCalcuation { 
 get => return _expensiveCalculation; set => _expensiveCalculation = value; };
 ``
-
+* Your variable names must have two words atleast, instead of *speed* in which is a float which is used to manipulate movement, you'd therefore make it *movementSpeed*, this also allows the reader to understand what the variable does aswell as find it much easier.
+* Booleans are usually IF this, if that, like isJumping  isRunning, isShooo
 ### Private vs Public
 Now, obviously you know the answer, if you want a variable to be accessed by another class you just make it private and make a get setter for it, but heres the problem, when are you meant to make it public, serialized, or use a get setter? Well in unity this is a very big question that doesnt exactly get explained thoroughly.
 
