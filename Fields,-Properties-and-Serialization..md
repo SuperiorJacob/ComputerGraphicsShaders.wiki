@@ -7,6 +7,10 @@ This wiki page contains information on how to properly layout fields, properties
    i. [Private vs Public](#private-vs-public)
 
       * [Public/Editor](#public-editor)
+      
+      * [Private](#private)
+
+   ii. [Layout and Organisation](#layout-and-organisation)
 
       * [Layout Code Example](#layout-code-example)
 3. [Properties](#properties)
