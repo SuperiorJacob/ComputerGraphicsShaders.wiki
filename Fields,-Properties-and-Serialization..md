@@ -5,8 +5,8 @@ This wiki page contains information on how to properly layout fields, properties
 2. [Fields](#fields)
    
    i. [Private vs Public](#private-vs-public)
-   ii. [Public/Editor](#public-editor)
-   iii. [Layout Code Example](#layout-code-example)
+ii. [Public/Editor](#public-editor)
+iii. [Layout Code Example](#layout-code-example)
 3. [Properties](#properties)
 4. [Serialization](#serialization)
 5. [How to change variable names without losing the current editor customized version?](#how-to-change-variable-names-without-losing-the-current-editor-customized-version-)
