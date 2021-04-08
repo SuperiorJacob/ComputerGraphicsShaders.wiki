@@ -10,8 +10,7 @@ Heres the basics to always remember:
 * Always use camelCase for fields.
 * Always use PascalCase for properties.
 * All private variables that have a property assigning to it, must be underscored.This also applies to editor exposed variables like public/serialized. Example: 
-`` private float _expensiveCalculation;
-
+``private float _expensiveCalculation;
 public ExpensiveCalcuation { 
 get => return _expensiveCalculation; set => _expensiveCalculation = value; };
 ``
