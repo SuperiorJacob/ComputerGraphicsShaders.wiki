@@ -20,8 +20,6 @@ get => return _expensiveCalculation; set => _expensiveCalculation = value; };
 ### Private vs Public
 Now, obviously you know the answer, if you want a variable to be accessed by another class you just make it private and make a get setter for it, but heres the problem, when are you meant to make it public, serialized, or use a get setter? Well in unity this is a very big question that doesnt exactly get explained thoroughly.
 
-## Properties (Get/Setters)
-
 #### Public/Editor
 There are three types of Public variable usage, ``being lazy`` - ``editor`` - ``accessability``.
 
@@ -53,6 +51,8 @@ Now, lets say you have several game objects needed, then make a list or array in
 
 #### Layout Code Example
 ``csharp``
+
+## Properties (Get/Setters)
 
 ## Serialization
 
