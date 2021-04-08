@@ -15,9 +15,12 @@ public ExpensiveCalcuation {
 get => return _expensiveCalculation; set => _expensiveCalculation = value; };
 ``
 * Your variable names must have two words atleast, instead of *speed* in which is a float which is used to manipulate movement, you'd therefore make it *movementSpeed*, this also allows the reader to understand what the variable does aswell as find it much easier.
-* Booleans are usually IF this, if that, like isJumping  isRunning, isShooo
+* Booleans are usually is doing or is not doing, so an example is: isJumping  isRunning, isShoooting etc.
+
 ### Private vs Public
 Now, obviously you know the answer, if you want a variable to be accessed by another class you just make it private and make a get setter for it, but heres the problem, when are you meant to make it public, serialized, or use a get setter? Well in unity this is a very big question that doesnt exactly get explained thoroughly.
+
+## Properties (Get/Setters)
 
 #### Public/Editor
 There are three types of Public variable usage, ``being lazy`` - ``editor`` - ``accessability``.
@@ -30,8 +33,27 @@ Now, if you want a value in the inspector but also accessable by everything then
 
 Now if you have a private variable but wish to expose it to the editor you can use ``[SerializeField]``.
 
-### Layout
+### Layout and Organisation
+When laying out your code from the top of the class to the bottom, this is my way of doing it and probably the nicest:
+1. Static
+2. Editor (Publics, Serializes)
+3. Privated
+4. Properties
 
-## Properties (Get/Setters)
+You also want to organise things and place them together if they have the same goal and if they dont or you have alot of the same type organise them like this:
+1. Variables
+2. Structs/Enums (Vectors, Enums, Data)
+3. Classes
+
+Remember you can also use the ``[Space()]`` attribute to seperate variable types to make it neat. Also remember to use the `` [Tooltip(string)]`` attribute for easy understanding of what the public variables do.
+
+You can also use the ``[Header(string)]`` attribute to declare a header for more readability in the editor.
+
+Now, lets say you have several game objects needed, then make a list or array instead of making a bunch of things. Or if you have a bunch of data like information for movement or information for many things that are in the generalized category of something like Movement, Shooting, Rigging etc, you can make a public struct in your class, ``[System.Serialize]`` it, and this allows you to have a category in the editor and have all your data nicely stored in one block instead of many! 
+
+#### Layout Code Example
+``csharp``
 
 ## Serialization
+
+## How to change variable names without losing the current editor customized version?
