@@ -19,7 +19,7 @@ Now, obviously you know the answer, if you want a variable to be accessed by ano
 #### Public/Editor
 There are three types of Public variable usage, ``being lazy`` - ``editor`` - ``accessability``.
 
-Obviously we want to avoid the lazy usage but in some cases being lazy is perfectly fine and fits into the standard, for example if we have a variable that is constantly changing and constantly being read, with zero calculations its literally just a variable then by all means make it public and go ham.
+Obviously we want to avoid the lazy usage but in some cases being lazy is perfectly fine and fits into the standard, for example if we have a variable that is constantly changing and constantly being read, with zero calculations its literally just a variable then by all means make it public and go ham (Examples of this include but not limited to: Arrays, Structs, Classes etc).
 
 This sadly becomes terrible when its a variable thats got some form of calculation, checker, or is a read only value, ontop of that it will be exposed to the editor unless you add a ``[HideInInspector]`` before it, but we still want to avoid any uneccesary public data, so thats where *Properties* come in.
 
