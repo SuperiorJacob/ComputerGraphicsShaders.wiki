@@ -9,9 +9,9 @@ The field, a pesky variable that without being done properly can lead to some ve
 Heres the basics to always remember:
 * Always use camelCase for fields.
 * Always use PascalCase for properties.
-* All private variables that have a property assigning to it, must be underscored.This also applies to editor exposed variables like public/serialized. Example: ```csharp private float _expensiveCalculation;
+* All private variables that have a property assigning to it, must be underscored.This also applies to editor exposed variables like public/serialized. Example: ``cs private float _expensiveCalculation;
 public ExpensiveCalcuation { get => return _expensiveCalculation; set => _expensiveCalculation = value; };
-```
+``
 
 ### Private vs Public
 Now, obviously you know the answer, if you want a variable to be accessed by another class you just make it private and make a get setter for it, but heres the problem, when are you meant to make it public, serialized, or use a get setter? Well in unity this is a very big question that doesnt exactly get explained thoroughly.
