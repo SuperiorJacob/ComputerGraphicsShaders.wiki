@@ -72,8 +72,12 @@ But don't forget, if your going to have a heap of data, and multiple objects who
 ``csharp``
 
 ## Properties
+A property is a way of handling the setting and getting of any field. This is very handy and useful for calculations without actually making multiple methods instead you can have everything defined in a get setter. Sadly because of how unknown a property can be on how it handles setting and getting, you cannot use these in the inspector. Thats why when you want inspector values just make them public fields, and handle properties as if another class was accessing it.
 
 ## Serialization
+You can pretty much serialize, what this does is expose any variable to the inspector and it will try its hardest to understand it. This allows for making private or protected variables editable by the inspector. To do this just right ``[Serialize]`` before any private variable and nothing can access it but the inspector can edit it. Good for object definitions.
+
+Another thing you can do is use ``[System.Serializable]`` before a struct or class and all of a sudden it will display in the inspector.
 
 ## How to change variable names without losing the current editor customized version
 Before changing the variable names, add a ``using UnityEngine.Serialization;`` to the top of the file. Dont worry, well delete this shortly.
